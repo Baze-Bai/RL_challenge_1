@@ -1,0 +1,41 @@
+# ===== Deep RL Challenge: .gitignore =====
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# --- Virtual Environments ---
+venv/
+.env/
+.venv/
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Project Outputs (auto-generated, can be reproduced) ---
+models/
+logs/
+results/
+figures/
+
+# --- PowerPoint output ---
+*.pptx
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
